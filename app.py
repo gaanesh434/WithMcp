@@ -131,6 +131,16 @@ def render_sidebar():
             unsafe_allow_html=True,
         )
 
+        # ── AWS Certification Badge ──
+        st.markdown("---")
+        st.markdown(
+            '<div style="text-align:center; color:#94a3b8; font-size:0.7rem; margin-bottom:4px;">🏆 Developer Certification</div>',
+            unsafe_allow_html=True,
+        )
+        cert_path = Path(__file__).parent / "assets" / "aws_certificate.jpg"
+        if cert_path.exists():
+            st.image(str(cert_path), caption="AWS Certified AI Practitioner — Kondragunta Leela Ganesh", use_container_width=True)
+
     return selected
 
 
